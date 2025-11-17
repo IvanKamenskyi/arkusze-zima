@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Remonty</title>
+</head>
+<body>
+
+<section>
+    <h2>Dla klientow</h2>
+    <form action="#" method="POST">
+        <label for="pracownicy">Ilu co najmniej pracownikow potrzebujesz?</label>
+        <input type="number" id="pracownicy" name="pracownicy" required>
+        <br>
+        <button type="submit">Szukaj firm</button>
+    </form>
+</section>
+
+<section>
+    <h2>Dla wykonawcow</h2>
+    <form action="#" method="POST">
+        <select id="specjalizacja" name="specjalizacja" required>
+            <option value="malowanie">Malowanie</option>
+            <option value="gipsowanie">Gipsowanie</option>
+        </select>
+        <br>
+
+        <div class="uslugi-group">
+            <input type="radio" id="malowanie" name="usluga" value="malowanie" checked>
+            <label for="malowanie">Malowanie</label><br>
+            <input type="radio" id="gipsowanie" name="usluga" value="gipsowanie">
+            <label for="gipsowanie">Gipsowanie</label>
+        </div>
+        <br>
+
+        <button type="submit">Szukaj klientow</button>
+    </form>
+</section>
+<p><a href="index.html" style="color:aquamarine;">Glowna strona</a></p>
+
+</body>
+</html>

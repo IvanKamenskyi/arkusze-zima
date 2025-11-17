@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Remonty</title>
+</head>
+<body>
+<section>
+    <h2>Zapisy na kursy</h2>
+    <form action="#" method="POST">
+        <label for="imie">Imie</label>
+        <br>
+        <input type="text" id="imie" name="imie" required>
+        <br>
+        <label for="nazwisko">Nazwisko</label>
+        <br>
+        <input type="text" id="nazwisko" name="nazwisko" required>
+        <br>
+        <label for="wiek">Wiek</label>
+        <br>
+        <input type="number" id="wiek" name="wiek" required min="18">
+        <br>
+        <label for="kurs">Rodzaj kursu</label>
+        <br>
+        <select id="kurs" name="kurs" required>
+            <option value="jezyk_angielski">Jezyk angielski</option>
+            <option value="jezyk_niemiecki">Jezyk niemiecki</option>
+            <option value="informatyka">Informatyka</option>
+            <option value="florystyka">Florystyka</option>
+            <option value="gastronomia">Gastronomia</option>
+            <option value="jezyk_francuski">Jezyk francuski</option>
+            <option value="spawanie">Spawanie</option>
+            <option value="rysunek_techniczny">Rysunek techniczny</option>
+        </select>
+        <br>
+        <button type="submit">Dodaj dane</button>
+    </form>
+</section>
+<p><a href="index.html" style="color:aquamarine;">Glowna strona</a></p>
+</body>
+</html>
